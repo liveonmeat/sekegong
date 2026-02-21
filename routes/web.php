@@ -1,7 +1,6 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PublicDashboardController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/', [PublicDashboardController::class, 'index']);
